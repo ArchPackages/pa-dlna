@@ -1,0 +1,35 @@
+pkgbase = pa-dlna
+	pkgdesc = Forwards audio to DLNA devices via PulseAudio or PipeWire (via 'python-libpulse')
+	pkgver = 1.2.1
+	pkgrel = 1
+	url = https://gitlab.com/xdegaye/pa-dlna
+	arch = any
+	license = MIT
+	checkdepends = python-pytest
+	makedepends = git
+	makedepends = python-build
+	makedepends = python-flit-core
+	makedepends = python-installer
+	makedepends = python-setuptools
+	makedepends = python-wheel
+	depends = libpulse
+	depends = python
+	depends = python-psutil
+	depends = python-libpulse>=0.7
+	depends = python-systemd
+	optdepends = ffmpeg: multiple formats support
+	optdepends = flac: flac transcoding support
+	optdepends = lame: mp3 transcoding support
+	optdepends = pulse-native-provider: To be used by a local pulseaudio implementation
+	optdepends = pipewire-pulse: To be used by a local pipewire implementation
+	optdepends = pulseaudio-dlna: Service file for pa-dlna in systemd format
+	provides = pa-dlna=1.2.1
+	provides = upnp-cmd=1.2.1
+	provides = upnp-cmd-git=1.2.1
+	provides = python-pa_dlna=1.2.1
+	provides = python-pa_dlna-git=1.2.1
+	provides = PULSEAUDIO-DLNA-SINK
+	source = git+https://gitlab.com/xdegaye/pa-dlna.git#tag=1.2.1
+	sha256sums = af21b27fbe72abd03b59951f46a8b7f2f1a3d34794b6436b277a2938bc9a059a
+
+pkgname = pa-dlna

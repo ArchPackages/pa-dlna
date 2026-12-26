@@ -1,0 +1,18 @@
+# makepkg build output
+pkg/
+src/
+out/
+*.pkg.tar
+*.pkg.tar.*
+*.src.tar
+*.src.tar.*
+*.log
+
+# makepkg VCS clone caches (used when SRCDEST is unset)
+/pa-dlna/pa-dlna/
+/python-libpulse/python-libpulse/
+
+# local editor/runtime noise
+*.swp
+*.swo
+*~
