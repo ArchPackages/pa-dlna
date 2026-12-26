@@ -1,7 +1,7 @@
 pkgbase = python-libpulse
 	pkgdesc = Asyncio interface to the Pulseaudio and Pipewire pulse library
 	pkgver = 0.7.1
-	pkgrel = 1
+	pkgrel = 2
 	url = https://gitlab.com/xdegaye/libpulse
 	arch = any
 	license = MIT

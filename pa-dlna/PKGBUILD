@@ -4,7 +4,7 @@
 # shellcheck shell=bash disable=SC2034,SC2154
 pkgname="pa-dlna"
 pkgver=1.2.1
-pkgrel=1
+pkgrel=2
 pkgdesc="Forwards audio to DLNA devices via PulseAudio or PipeWire (via 'python-libpulse')"
 arch=(
   'any'
@@ -70,5 +70,7 @@ package() {
   cd "$pkgname"
   python -m installer --destdir="${pkgdir}" dist/*.whl
   install -Dm644 LICENSE "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+  # The wheel install honours a restrictive umask; keep installed files readable.
+  chmod -R a+rX "${pkgdir}/usr"
 }
 # vim:set ts=2 sw=2 et:

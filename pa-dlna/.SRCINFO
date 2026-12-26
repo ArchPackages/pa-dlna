@@ -1,7 +1,7 @@
 pkgbase = pa-dlna
 	pkgdesc = Forwards audio to DLNA devices via PulseAudio or PipeWire (via 'python-libpulse')
 	pkgver = 1.2.1
-	pkgrel = 1
+	pkgrel = 2
 	url = https://gitlab.com/xdegaye/pa-dlna
 	arch = any
 	license = MIT

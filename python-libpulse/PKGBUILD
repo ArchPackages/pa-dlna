@@ -6,7 +6,7 @@
 
 pkgname=python-libpulse
 pkgver=0.7.1
-pkgrel=1
+pkgrel=2
 pkgdesc="Asyncio interface to the Pulseaudio and Pipewire pulse library"
 arch=('any')
 url="https://gitlab.com/xdegaye/libpulse"
@@ -45,5 +45,7 @@ package() {
   install -D -m644 -v -t "${pkgdir}/usr/share/doc/${pkgname}" README.rst
   install -D -m644 -v -t "${pkgdir}/usr/share/licenses/${pkgname}" LICENSE
   ln -svr "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE" "${pkgdir}/usr/share/doc/${pkgname}/LICENSE"
+  # The wheel install honours a restrictive umask; keep installed files readable.
+  chmod -R a+rX "${pkgdir}/usr"
 }
 # vim:set ts=2 sw=2 et:
