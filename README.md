@@ -35,7 +35,11 @@ The upstream project is written by **Xavier de Gaye**. Many thanks to the AUR
 maintainers and to the upstream author.
 
 This fork is maintained by **Miroslav Pavleski** <miroslav@pavleski.net> and is
-published under the [ArchPackages organization](https://github.com/ArchPackages).
+published through the [ArchPackages pacman repository](https://archpackages.github.io/archrepo/)
+([source](https://github.com/ArchPackages/archrepo)).
+
+Related project: [ArchPackages/pipewire-raop](https://github.com/ArchPackages/pipewire-raop)
+builds the PipeWire RAOP/AirPlay modules for the same receiver setup.
 
 ## Why this fork
 
