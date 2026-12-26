@@ -35,7 +35,7 @@ The upstream project is written by **Xavier de Gaye**. Many thanks to the AUR
 maintainers and to the upstream author.
 
 This fork is maintained by **Miroslav Pavleski** <miroslav@pavleski.net> and is
-published through the [ArchPackages pacman repository](https://archpackages.github.io/archrepo/).
+published under the [ArchPackages organization](https://github.com/ArchPackages).
 
 ## Why this fork
 
