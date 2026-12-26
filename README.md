@@ -6,16 +6,16 @@ media renderers. Each renderer is exposed as a regular sound sink.
 
 Current versions:
 
-- `python-libpulse` **0.7.1-1**
-- `pa-dlna` **1.2.1-1**
+- `python-libpulse` **0.7.1-2**
+- `pa-dlna` **1.2.1-2**
 - `pulseaudio-dlna` **1-3**
 
 ## Packages
 
 | Directory | Package | Description |
 |---|---|---|
-| `python-libpulse/` | `python-libpulse` 0.7.1-1 | Asyncio/ctypes interface to `libpulse` (PulseAudio and PipeWire) |
-| `pa-dlna/` | `pa-dlna` 1.2.1-1 | UPnP/DLNA control point and HTTP streaming server |
+| `python-libpulse/` | `python-libpulse` 0.7.1-2 | Asyncio/ctypes interface to `libpulse` (PulseAudio and PipeWire) |
+| `pa-dlna/` | `pa-dlna` 1.2.1-2 | UPnP/DLNA control point and HTTP streaming server |
 | `pulseaudio-dlna/` | `pulseaudio-dlna` 1-3 | Metapackage shipping the `pulseaudio-dlna.service` systemd user unit |
 
 ## Fork provenance
